@@ -1,0 +1,52 @@
+[
+    {
+        "name": "Free Wi-Fi",
+      "category": "",
+        "status": "Active",
+        "image": "data/Wifi.jpg",
+        "description": "Stay connected with our complimentary high-speed wireless internet access throughout the hotel."
+    },
+    {
+        "name": "Swimming Pool",
+        "image": "data/pool.jpg",
+        "category": "",
+        "status": "Active",
+        "description": "Enjoy a refreshing swim in our outdoor pool, perfect for relaxation and leisure."
+    },
+    {
+        "name": "Fitness Center",
+        "image": "data/gym.png",
+        "category": "",
+        "status": "Active",
+        "description": "Maintain your fitness routine with our state-of-the-art gym facilities, open 24/7 for your convenience."
+    },
+    {
+        "name": "Restaurant & Bar",
+        "image": "data/Restaurant.png",
+        "category": "",
+        "status": "Active",
+        "description": "Savor delicious meals and refreshing drinks at our on-site restaurant and bar, offering a variety of cuisines."
+    },
+    {
+        "name": "Conference Rooms",
+        "icon": "Wifi",
+        "category": "",
+        "status": "Active",
+        "image": "data/Conference.jpeg",
+        "description": "Access our fully equipped business center for all your professional needs, including printing and meeting rooms."
+    },
+    {
+        "name": "Laundry Service",
+        "image": "data/Laundry.jpg",
+        "category": "",
+        "status": "Active",
+        "description": "Take advantage of our efficient laundry and dry-cleaning services to keep your wardrobe fresh."
+    },
+    {
+        "name": "Parking",
+        "category": "",
+        "status": "Active",
+        "image": "data/parking.webp",
+        "description": "Enjoy complimentary on-site parking for hotel guests, ensuring a hassle-free stay."
+    }
+]

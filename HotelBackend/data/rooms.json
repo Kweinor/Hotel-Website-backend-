@@ -1,0 +1,98 @@
+[{
+  
+  "name": "Executive Room",
+ 
+  "amenities": ["Projector", "Whiteboard", "Wi-Fi", "Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 550.00,
+  "status": "Available",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "data/modern-luxury-bedroom-suite-bathroom.jpg",
+      "data/room-interior-hotel-bedroom (1).jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Normal Room",
+
+  "amenities": ["Ceiling fan", "Wi-Fi", "Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 200.00,
+  "status": "Available",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Superior Room",
+
+  "amenities": [ "working desk", "Wi-Fi", "Conference Phone", "Air Conditioning"," Coffee Machine", "TV"],
+  "price": 750.00,
+  "status": "Booked",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Standard Suite",
+  "capacity": 2,
+  "amenities": ["Projector", "Whiteboard", "Wi-Fi","Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 300.00,
+  "status": "Available",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Family Chalet",
+  "capacity": 1,
+  "amenities": ["Projector", "Whiteboard", "Wi-Fi", "Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 1250.00,
+  "status": "Maintenance",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Executive Room",
+ 
+  "amenities": ["Projector", "Whiteboard", "Wi-Fi", "Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 250.00,
+  "status": "Available",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+},
+{
+  
+  "name": "Royal Suite",
+  "capacity": 2,
+  "amenities": ["working desk", "Wi-Fi", "Conference Phone", "Air Conditioning", "Coffee Machine", "TV"],
+  "price": 990.00,
+  "status": "Available",
+    "description": "A luxurious room with modern amenities suitable for business travelers.",
+    "images": [
+      "https://example.com/images/executive_room_1.jpg",
+      "https://example.com/images/executive_room_2.jpg"
+    ]
+ 
+}]
